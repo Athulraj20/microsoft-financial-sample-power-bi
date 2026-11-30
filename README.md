@@ -22,11 +22,11 @@ All six products generated a profit overall. In the Enterprise segment, all six 
 
 **Sales Overview**
 
-![Sales Overview screenshot](sales-overview.png)
+![Sales Overview screenshot](preview/sales-overview.png)
 
 **Sales Growth & Market Mix**
 
-![Sales Growth and Market Mix screenshot](market-mix.png)
+![Sales Growth and Market Mix screenshot](/previewmarket-mix.png)
 
 **Report note.** The screenshots and supplied PBIX show 223.9 on the Profit Margin card. The verified overall margin is 14.23%, calculated as total profit divided by total net sales. The supplied report version needs that card rebound to the weighted margin measure.
 
